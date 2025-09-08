@@ -19,7 +19,10 @@ const PORT = process.env.PORT || 3000;
 connectDB();
 
 // CORS config
-const allowedOrigins = ["http://localhost:3000"];
+const allowedOrigins = [
+  "http://localhost:3000",
+  "https://idea-drop-api-1tkh.onrender.com",
+];
 
 app.use(
   cors({

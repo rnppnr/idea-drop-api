@@ -21,7 +21,7 @@ connectDB();
 // CORS config
 const allowedOrigins = [
   "http://localhost:3000",
-  "https://idea-drop-8m5bk95jj-rnppnrs-projects.vercel.app/",
+  "https://idea-drop-ui-inky.vercel.app",
 ];
 
 app.use(
